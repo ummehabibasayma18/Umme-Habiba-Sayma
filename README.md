@@ -8,7 +8,7 @@
 - 🌱 Learning: Advanced JavaScript, API Integration & RESTful Services  
 - 👯 Looking to collaborate on: Modern Web Applications & Laravel Projects  
 - 💬 Ask me about: HTML, CSS, JavaScript, PHP, Laravel, MySQL  
-- 📫 Reach me at: your-email@example.com  
+- 📫 Reach me at: 18uhsayma@gmail.com  
 - ⚡ Fun fact: I love solving real-world problems through clean and efficient code!  
 
 ---
@@ -20,20 +20,6 @@
 
 ---
 
-## 📊 GitHub Stats
-![Umme Habiba's GitHub stats](https://github-readme-stats.vercel.app/api?username=ummehabiba&show_icons=true&theme=tokyonight)
-
----
-
-## 🏆 Top Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ummehabiba&layout=compact&theme=tokyonight)
-
----
-
-## 🏅 GitHub Profile Trophy
-![trophy](https://github-profile-trophy.vercel.app/?username=ummehabiba&theme=onedark)
-
----
 
 ## 🌐 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/ummehabibasayma18/)
